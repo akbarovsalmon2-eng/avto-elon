@@ -1,0 +1,95 @@
+body {
+  color: #263238;
+  background-color: #f2f4f5;
+  font-family: Arial, sans-serif;
+}
+
+.site-header {
+  color: white;
+  background-color: #263746;
+  text-align: center;
+}
+
+.logo {
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #ffb19e;
+}
+
+.main-nav a {
+  color: white;
+}
+
+.hero {
+  color: white;
+  background-color: #354e63;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 36px;
+}
+
+.hero-text {
+  color: #e2e8ed;
+}
+
+.button {
+  color: white;
+  background-color: #d94d32;
+  font-weight: bold;
+}
+
+.section,
+.page-content {
+  text-align: center;
+}
+
+.eyebrow {
+  color: #d94d32;
+  font-weight: bold;
+}
+
+.car-card {
+  background-color: white;
+  text-align: center;
+}
+
+.car-info h2,
+.car-info h3 {
+  color: #263746;
+}
+
+.car-year,
+.car-location {
+  color: #687780;
+}
+
+.price {
+  color: #d94d32;
+  font-weight: bold;
+}
+
+.text-link,
+.contact-item a {
+  color: #d94d32;
+}
+
+.contact-card {
+  background-color: white;
+  text-align: center;
+}
+
+.site-footer {
+  color: white;
+  background-color: #263746;
+  text-align: center;
+}
+
+.footer-content p {
+  color: #e2e8ed;
+}
